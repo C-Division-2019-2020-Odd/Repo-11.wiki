@@ -14,6 +14,9 @@ All modern clocks use oscillation. Although the mechanisms they use vary, all os
 
 ## problems
 
+## The Gears Put to Work
+Most analog clocks are battery powered, some may be powered by electricity, and there are still clocks made that work on mechanical power, or the winding and controlled release of the wound-up pressure.
+
 ## 3} Power source
 (1)In mechanical clocks, the power source is typically either a weight suspended from a cord or chain wrapped around a pulley, sprocket or drum; or a spiral spring called a mainspring. Mechanical clocks must be wound periodically, usually by turning a knob or key or by pulling on the free end of the chain, to store energy in the weight or spring to keep the clock running.
 
