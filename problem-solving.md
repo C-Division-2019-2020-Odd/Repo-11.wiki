@@ -10,8 +10,7 @@ The mechanical clock was invented in the Middle Ages. Who made the first one and
 
 ## problems
 
-## The Gears Put to Work
-Most analog clocks are battery powered, some may be powered by electricity, and there are still clocks made that work on mechanical power, or the winding and controlled release of the wound-up pressure.
+
 
 Whatever the power source, the power pushes the gears into motion. The gears move simultaneously, each turning the same degree per second as the next gear.
 The hands of the clock are attached to its own gear, moving it to turn at the rate determined by which hand it is. Different cog sizes and different teeth sizes help to differentiate the turning time of each hand.
