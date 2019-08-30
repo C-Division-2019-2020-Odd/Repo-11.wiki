@@ -10,7 +10,8 @@ The mechanical clock was invented in the Middle Ages. Who made the first one and
 An old watch manufacturer wants to install a unique clock in the lounge area to their manufacturing unit.Company being known for its history and quality, they prefer to showcase a functioning mechanical clock.we are supposed to build a reliable mechanical clock for the company using recent technology.
 
 ## problems
-The Gears Put to Work
+
+## The Gears Put to Work
 Most analog clocks are battery powered, some may be powered by electricity, and there are still clocks made that work on mechanical power, or the winding and controlled release of the wound-up pressure.
 
 Whatever the power source, the power pushes the gears into motion. The gears move simultaneously, each turning the same degree per second as the next gear.
