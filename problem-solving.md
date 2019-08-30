@@ -9,6 +9,15 @@ The mechanical clock was invented in the Middle Ages. Who made the first one and
 ## # NEED STATEMENT
 An old watch manufacturer wants to install a unique clock in the lounge area to their manufacturing unit.Company being known for its history and quality, they prefer to showcase a functioning mechanical clock.we are supposed to build a reliable mechanical clock for the company using recent technology.
 
+## problems
+The Gears Put to Work
+Most analog clocks are battery powered, some may be powered by electricity, and there are still clocks made that work on mechanical power, or the winding and controlled release of the wound-up pressure.
+
+Whatever the power source, the power pushes the gears into motion. The gears move simultaneously, each turning the same degree per second as the next gear.
+The hands of the clock are attached to its own gear, moving it to turn at the rate determined by which hand it is. Different cog sizes and different teeth sizes help to differentiate the turning time of each hand.
+
+
+
 ## 2} Operation/Working
 All modern clocks use oscillation. Although the mechanisms they use vary, all oscillating clocks, mechanical, digital and atomic, work similarly and can be divided into analogous parts. They consist of an object that repeats the same motion over and over again, an oscillator, with a precisely constant time interval between each repetition, or 'beat'. Attached to the oscillator is a controller device, which sustains the oscillator's motion by replacing the energy it loses to friction and converts its oscillations into a series of pulses. The pulses are then counted by some type of counter, and the number of counts is converted into convenient units, usually seconds, minutes, hours, etc. Finally some kind of indicator displays the result in a human readable form. (link: )
 
