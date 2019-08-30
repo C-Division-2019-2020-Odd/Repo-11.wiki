@@ -6,8 +6,7 @@ A clock is an instrument used to measure, keep, and indicate time. The clock is 
 ## 1} The History Of Mechanical Clocks
 The mechanical clock was invented in the Middle Ages. Who made the first one and when is not known but it was around the end of the 13th century. In 1309 a clock is recorded in a church in Italy. The oldest working clock in the world is in Salisbury Cathedral.
 
-## # NEED STATEMENT
-An old watch manufacturer wants to install a unique clock in the lounge area to their manufacturing unit.Company being known for its history and quality, they prefer to showcase a functioning mechanical clock.we are supposed to build a reliable mechanical clock for the company using recent technology.
+
 
 ## problems
 
