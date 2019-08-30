@@ -1,8 +1,9 @@
-# NEED STATEMENT
+# THE NEED STATEMENT: MECHANICAL CLOCK 
 **An old watch manufacturer wants to install a unique clock in the lounge area to their manufacturing unit.Company being known for its history and quality, they prefer to showcase a functioning mechanical clock.we are supposed to build a reliable mechanical clock for the company using recent technology.**
 
-# MECHANICAL CLOCK
+
 ![mechanical clock](https://i.ytimg.com/vi/QJ_tt9Cdxh4/maxresdefault.jpg)
+ ***MECHANICAL CLOCK*:**
 A clock is an instrument used to measure, keep, and indicate time. The clock is one of the oldest human inventions, meeting the need to measure intervals of time shorter than the natural units: the day, the lunar month, and the year. Devices operating on several physical processes have been used over the millennia.
 
 
@@ -87,10 +88,4 @@ Main articles: Time standard and Atomic clock For some scientific work timing of
 ## 9} Hints and Ideas
 ## 10} References/Websites
 1.Instructables.com , 2.the DIY networks.com , 3.life hacker.com , 4.Do It Yourself.com , 5.You Tube, 6.craftster.com, 7.vintage Revivals,
-
-Links
-^ Vincent, James (22 April 2015). "The most accurate clock ever built only loses one second every 15 billion years". The Verge. Retrieved 17 September 2016.
-^ Gibney, Elizabeth (4 June 2015). "Hyper-precise atomic clocks face off to redefine time". Nature. pp. 16–17. doi:10.1038/522016a. Retrieved 17 September 2016.
-^ Pogge, Richard W.; "Real-World Relativity: The GPS Navigation System" Accessed 30 June 2012.
-^ Steven J. Murdoch. Hot or Not: Revealing Hidden Services by their Clock Skew, ACM CCS 2006. (pdf)
 
