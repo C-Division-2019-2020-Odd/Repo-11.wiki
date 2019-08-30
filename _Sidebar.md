@@ -1,1 +1,2 @@
 group members
+power source
