@@ -101,13 +101,17 @@ Most digital computers depend on an internal signal at constant frequency to syn
 ## 7} Time standards
 Main articles: Time standard and Atomic clock For some scientific work timing of the utmost accuracy is essential. It is also necessary to have a standard of the maximum accuracy against which working clocks can be calibrated. An ideal clock would give the time to unlimited accuracy, but this is not realisable. Many physical processes, in particular including some transitions between atomic energy levels, occur at exceedingly stable frequency; counting cycles of such a process can give a very accurate and consistent time—clocks which work this way are usually called atomic clocks. Such clocks are typically large, very expensive, require a controlled environment, and are far more accurate than required for most purposes; they are typically used in a standards laboratory.
 
-## 8} Difference between Mechanical and Analog Clock
-|Electronical components|Mechanical components|
--------------------------|----------------------
-|*Serial no.|*Mechanical gares |
-|       |                  |
-|*Dail train	|*Balence wheel |
-|*Winding stem	|*Main wheel |
+## 8} 
+Sn No |components | mechanism | links
+------|-----------|-----------|------
+1     | main spring | provides power | https://en.wikipedia.org/wiki/Mainspring (main spring)
+2     | escapement  |distributes the impulse from the oscilator | https://en.wikipedia.org/wiki/Escapement (escapement)
+3     | gears       | transmits power |https://en.wikipedia.org/wiki/Gear (gears) 
+4    | balence spring | which oscilates there by making divison of time |https://en.wikipedia.org/wiki/Balance_spring ( balence spring)
+5     |small AC synchronous motor |which turns the clock's hands through a reduction gear train.|https://en.wikipedia.org/wiki/Synchronous_motor (synchronous motor)
+6  | crystal oscillator |creates a signal with very precise frequency |https://en.wikipedia.org/wiki/Crystal_oscillator ( crystal oscilator)
+7 | Resonator | it is a devise which exhibit resonsnce behaveor |https://en.wikipedia.org/wiki/Resonator (resonator)
+8|  integrated circuits | is a set of electronic circuits on one small flat piece |https://en.wikipedia.org/wiki/Integrated_circuit (integrated chip)
 
 # 9} Hints and Ideas
 
