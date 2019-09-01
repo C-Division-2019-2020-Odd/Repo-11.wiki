@@ -104,7 +104,8 @@ Main articles: Time standard and Atomic clock For some scientific work timing of
 ## 8} Difference between Mechanical and Analog Clock
 |Electronical components|Mechanical components|
 -------------------------|----------------------
-|*Electric cell	|*Mechanical gares |
+|*Serial no.|*Mechanical gares |
+|       |                  |
 |*Dail train	|*Balence wheel |
 |*Winding stem	|*Main wheel |
 ## 9} Hints and Ideas
