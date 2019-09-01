@@ -31,6 +31,9 @@ The mechanical clock was invented in the Middle Ages. Who made the first one and
 
 ## Infinity-Mirror-Clock-1/
 
+## DIY-Exploding-Wall-Clock-With-Motion-Lighting/
+
+
 
 
 # Existing Problems and their solutions
@@ -116,6 +119,8 @@ Sn No |Parts | Mechanism | Links
 7        |  Integrated circuits | is a set of electronic circuits on one small flat piece |https://en.wikipedia.org/wiki/Integrated_circuit (integrated chip)
 
 # 9} Hints and Ideas
+
+## Tolls Required
 
 ## Important observation
 
