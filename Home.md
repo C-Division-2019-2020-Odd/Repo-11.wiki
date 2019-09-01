@@ -115,10 +115,10 @@ Sn No |Parts | Mechanism | Links|Images|
 3    | Balance spring | which oscillates thereby making a division of time |https://en.wikipedia.org/wiki/Balance_spring ( balance spring)|..........|
 4    |Small AC synchronous motor |which turns the clock's hands through a reduction gear train.|https://en.wikipedia.org/wiki/Synchronous_motor (synchronous motor)|......|
 5  | Crystal oscillator |Creates a signal with very precise frequency |https://en.wikipedia.org/wiki/Crystal_oscillator ( crystal oscillator)|...........|
-6         | Resonator | It is a device which exhibits resonance behavior |https://en.wikipedia.org/wiki/Resonator (resonator)|...........|
-7        |  Integrated circuits | is a set of electronic circuits on one small flat piece |https://en.wikipedia.org/wiki/Integrated_circuit (integrated chip)|........|
+6         | Resonator | It is a device which exhibits resonance behavior |https://en.wikipedia.org/wiki/Resonator (resonator)|![RESONATOR](blob:https://web.whatsapp.com/032407e9-444b-4347-a302-899d7defeef6)|
+7        |  Integrated circuits | is a set of electronic circuits on one small flat piece |https://en.wikipedia.org/wiki/Integrated_circuit (integrated chip)| ![IC](2wCEAAkGBxATERMTExMSFRUVGRZGRgYGB4aHRgaGBsYGxsZGh0YHCgiHx0lHxgXITEhJSkrMC4uGh8zOD8tNygtLysBCgoKDg0OGxAQGzUlHyYvLzItLi0wLy0tLy0vLy0tLy8tLS8yLS0tLS8tLS0vLS0tLS0tLS0tLS0tLS0tLS0tLf)|
 
-# 9} Hints and Ideas
+# 9} Hints and Ideas 
 
 ## Tolls Required
 
