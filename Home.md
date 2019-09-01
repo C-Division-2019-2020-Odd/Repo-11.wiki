@@ -122,6 +122,34 @@ Sn No |Parts | Mechanism | Links
 
 ## Tolls Required
 
+Wood board MIN 21x21cm and 1.8cm thickness (local hardware store) 
+
+Wood finish (local hardware store) 
+
+Plywood (local hardware store) 
+
+Wood glue: https://amzn.to/2E8Baus
+
+Super glue https://amzn.to/2PeaXM7
+
+Clock Mechanism https://amzn.to/2PcL13u
+
+1x AA Battery (local hardware store) 
+
+NPN Transistor https://amzn.to/2Pdg1QA
+
+IP20 RGBW LED strip https://amzn.to/2U2W6rg
+
+2x 18650 3000+ mAh protected Li-Ion batteries https://amzn.to/2Sq0U8I
+
+DIY battery box https://amzn.to/2DTgCoS
+
+HC-SR501 Motion sensor https://amzn.to/2QBSON7
+
+Wires (local hardware store) 
+
+Electrical tape (local hardware store)
+
 ## Important observation
 
 # Estimated cost
