@@ -104,15 +104,14 @@ Main articles: Time standard and Atomic clock For some scientific work timing of
 ## 8} 
 Sn No |Parts | Mechanism | Links
 ------|-----------|-----------|------
-
 1    | Escapement  |Distributes the impulse from the oscilator | https://en.wikipedia.org/wiki/Escapement (escapement)
 2     | Gears       | Transmits power |https://en.wikipedia.org/wiki/Gear (gears) 
 3    | Balence spring | which oscilates there by making divison of time |https://en.wikipedia.org/wiki/Balance_spring ( balence spring)
 4    |Small AC synchronous motor |which turns the clock's hands through a reduction gear train.|https://en.wikipedia.org/wiki/Synchronous_motor (synchronous motor)
 5  | Crystal oscillator |Creates a signal with very precise frequency |https://en.wikipedia.org/wiki/Crystal_oscillator ( crystal oscilator)
-6 | Resonator | It is a devise which exhibit resonsnce behaveor |https://en.wikipedia.org/wiki/Resonator (resonator)
-7|  Integrated circuits | is a set of electronic circuits on one small flat piece |https://en.wikipedia.org/wiki/Integrated_circuit (integrated chip)
-8| Battery |power source | https://en.wikipedia.org/wiki/Electric_battery (battery)
+6         | Resonator | It is a devise which exhibit resonsnce behaveor |https://en.wikipedia.org/wiki/Resonator (resonator)
+7        |  Integrated circuits | is a set of electronic circuits on one small flat piece |https://en.wikipedia.org/wiki/Integrated_circuit (integrated chip)
+
 # 9} Hints and Ideas
 
 ## Important observation
