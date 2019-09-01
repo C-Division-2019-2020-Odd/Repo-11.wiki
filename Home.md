@@ -108,15 +108,15 @@ Most digital computers depend on an internal signal at constant frequency to syn
 Main articles: Time standard and Atomic clock For some scientific work timing of the utmost accuracy is essential. It is also necessary to have a standard of the maximum accuracy against which working clocks can be calibrated. An ideal clock would give the time to unlimited accuracy, but this is not realisable. Many physical processes, in particular including some transitions between atomic energy levels, occur at exceedingly stable frequency; counting cycles of such a process can give a very accurate and consistent time—clocks which work this way are usually called atomic clocks. Such clocks are typically large, very expensive, require a controlled environment, and are far more accurate than required for most purposes; they are typically used in a standards laboratory.
 
 ## 8} 
-Sn No |Parts | Mechanism | Links
-------|-----------|-----------|------
-1    | Escapement  |Distributes the impulse from the oscillator | https://en.wikipedia.org/wiki/Escapement (escapement)
-2     | Gears       | Transmits power |https://en.wikipedia.org/wiki/Gear (gears) 
-3    | Balance spring | which oscillates thereby making a division of time |https://en.wikipedia.org/wiki/Balance_spring ( balance spring)
-4    |Small AC synchronous motor |which turns the clock's hands through a reduction gear train.|https://en.wikipedia.org/wiki/Synchronous_motor (synchronous motor)
-5  | Crystal oscillator |Creates a signal with very precise frequency |https://en.wikipedia.org/wiki/Crystal_oscillator ( crystal oscillator)
-6         | Resonator | It is a device which exhibits resonance behavior |https://en.wikipedia.org/wiki/Resonator (resonator)
-7        |  Integrated circuits | is a set of electronic circuits on one small flat piece |https://en.wikipedia.org/wiki/Integrated_circuit (integrated chip)
+Sn No |Parts | Mechanism | Links|Images|
+------|-----------|-----------|------|------------
+1    | Escapement  |Distributes the impulse from the oscillator | https://en.wikipedia.org/wiki/Escapement (escapement)| ..|
+2     | Gears       | Transmits power |https://en.wikipedia.org/wiki/Gear (gears)|.......| 
+3    | Balance spring | which oscillates thereby making a division of time |https://en.wikipedia.org/wiki/Balance_spring ( balance spring)|..........|
+4    |Small AC synchronous motor |which turns the clock's hands through a reduction gear train.|https://en.wikipedia.org/wiki/Synchronous_motor (synchronous motor)|......|
+5  | Crystal oscillator |Creates a signal with very precise frequency |https://en.wikipedia.org/wiki/Crystal_oscillator ( crystal oscillator)|...........|
+6         | Resonator | It is a device which exhibits resonance behavior |https://en.wikipedia.org/wiki/Resonator (resonator)|...........|
+7        |  Integrated circuits | is a set of electronic circuits on one small flat piece |https://en.wikipedia.org/wiki/Integrated_circuit (integrated chip)|........|
 
 # 9} Hints and Ideas
 
