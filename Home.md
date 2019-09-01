@@ -3,6 +3,8 @@
 
 
 ![mechanical clock](https://i.ytimg.com/vi/QJ_tt9Cdxh4/maxresdefault.jpg)
+                                                Fig 1.1; Mecanical clock
+
  ***MECHANICAL CLOCK*:**
 A clock is an instrument used to measure, keep, and indicate time. The clock is one of the oldest human inventions, meeting the need to measure intervals of time shorter than the natural units: the day, the lunar month, and the year. Devices operating on several physical processes have been used over the millennia.
 
