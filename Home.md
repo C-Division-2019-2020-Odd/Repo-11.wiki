@@ -47,13 +47,13 @@ All modern clocks use oscillation. Although the mechanisms they use vary, all os
 Most analog clocks are battery powered, some may be powered by electricity, and there are still clocks made that work on mechanical power, or the winding and controlled release of the wound-up pressure.
 
 ## 3} Power source
-(1)In mechanical clocks, the power source is typically either a weight suspended from a cord or chain wrapped around a pulley, sprocket or drum; or a spiral spring called a mainspring. Mechanical clocks must be wound periodically, usually by turning a knob or key or by pulling on the free end of the chain, to store energy in the weight or spring to keep the clock running.
+(1)**In mechanical clocks**, the power source is typically either a weight suspended from a cord or chain wrapped around a pulley, sprocket or drum; or a spiral spring called a mainspring. Mechanical clocks must be wound periodically, usually by turning a knob or key or by pulling on the free end of the chain, to store energy in the weight or spring to keep the clock running.
 
-(2)In electric clocks, the power source is either a battery or the AC power line. In clocks that use AC power, a small backup battery is often included to keep the clock running.
+(2)**In electric clocks**, the power source is either a battery or the AC power line. In clocks that use AC power, a small backup battery is often included to keep the clock running.
 
-(3)Synchronized clocks, Synchronous electric clocks do not have an internal oscillator, but count cycles of the 50 or 60 Hz oscillation of the AC power line, which is synchronized by the utility to a precision oscillator. The counting may be done electronically, usually in clocks with digital displays, or, in analog clocks, the AC may drive a synchronous motor which rotates an exact fraction of a revolution for every cycle of the line voltage, and drives the gear train. e.g; Computer real-time clocks keep time with a quartz crystal, but can be periodically (usually weekly) synchronized over the Internet to atomic clocks (UTC), using the Network Time Protocol (NTP). Sometimes computers on a local area network (LAN) get their time from a single local server which is maintained accurately.
+(3)**Synchronized clocks**, Synchronous electric clocks do not have an internal oscillator, but count cycles of the 50 or 60 Hz oscillation of the AC power line, which is synchronized by the utility to a precision oscillator. The counting may be done electronically, usually in clocks with digital displays, or, in analog clocks, the AC may drive a synchronous motor which rotates an exact fraction of a revolution for every cycle of the line voltage, and drives the gear train. e.g; Computer real-time clocks keep time with a quartz crystal, but can be periodically (usually weekly) synchronized over the Internet to atomic clocks (UTC), using the Network Time Protocol (NTP). Sometimes computers on a local area network (LAN) get their time from a single local server which is maintained accurately.
 
-(4)Controller, This has the dual function of keeping the oscillator running by giving it 'pushes' to replace the energy lost to friction, and converting its vibrations into a series of pulses that serve to measure the time.
+(4)**Controller**, This has the dual function of keeping the oscillator running by giving it 'pushes' to replace the energy lost to friction, and converting its vibrations into a series of pulses that serve to measure the time.
 
 •	In mechanical clocks, this is the escapement, which gives precise pushes to the swinging pendulum or balance wheel, and releases one gear tooth of the escape wheel at each swing, allowing all the clock's wheels to move forward a fixed amount with each swing.
 
@@ -66,9 +66,9 @@ Most analog clocks are battery powered, some may be powered by electricity, and 
 ## 4} Components and Sub-Components
 The internal mechanism of a watch, excluding the face and hands, is called the movement. All mechanical watches have these five parts:
 
-A mainspring,[4] which stores mechanical energy to power the watch.
+A mainspring, which stores mechanical energy to power the watch.
 
-A gear train, called the wheel train,[5] which has the dual function of transmitting the force of the mainspring to the balance wheel and adding up the swings of the balance wheel to get units of seconds, minutes, and hours. A separate part of the gear train, called the keyless work, allows the user to wind the mainspring and enables the hands to be moved to set the time.
+A gear train, called the wheel train, which has the dual function of transmitting the force of the mainspring to the balance wheel and adding up the swings of the balance wheel to get units of seconds, minutes, and hours. A separate part of the gear train, called the keyless work, allows the user to wind the mainspring and enables the hands to be moved to set the time.
 
 A balance wheel, which oscillates back and forth. Each swing of the balance wheel takes precisely the same amount of time. This is the timekeeping element in the watch.
 
@@ -76,17 +76,17 @@ An escapement mechanism, which has the dual function of keeping the balance whee
 
 An indicating dial, usually a traditional clock face with rotating hands, to display the time in a human-readable form. Additional functions on a watch besides the basic timekeeping ones are traditionally called complications. Mechanical watches may have these complications: Automatic winding or self-winding—in order to eliminate the need to wind the watch, this device winds the watch's mainspring automatically using the natural motions of the wrist, with a rotating-weight mechanism.
 
-*Calendar—displays the date, and often the weekday, month, and year. Simple calendar watches do not account for the different lengths of the months, requiring the user to reset the date 5 times a year, but perpetual calendar watches account for this and even leap years.[6] An annual calendar does not make the leap year adjustment and treats February as a 30-day month, so the date must be reset on March 1 every year when it incorrectly says February 29 or 30.
+***Calendar***—displays the date, and often the weekday, month, and year. Simple calendar watches do not account for the different lengths of the months, requiring the user to reset the date 5 times a year, but perpetual calendar watches account for this and even leap years.[6] An annual calendar does not make the leap year adjustment and treats February as a 30-day month, so the date must be reset on March 1 every year when it incorrectly says February 29 or 30.
 
-*Alarm—a bell or buzzer that can be set to go off at a given time.
+***Alarm***—a bell or buzzer that can be set to go off at a given time.
 
-*Chronograph—a watch with additional stopwatch functions. Buttons on the case start and stop the second hand and reset it to zero, and usually, several subdials display the elapsed time in larger units.
+***Chronograph***—a watch with additional stopwatch functions. Buttons on the case start and stop the second hand and reset it to zero, and usually, several subdials display the elapsed time in larger units.
 
-*Hacking feature—found on military watches, a mechanism that stops the second hand while the watch is being set. This enables watches to be synchronized to the precise second. This is now a very common feature on many watches.
+***Hacking feature***—found on military watches, a mechanism that stops the second hand while the watch is being set. This enables watches to be synchronized to the precise second. This is now a very common feature on many watches.
 
-*Moon phase dial—shows the phase of the moon with a moon face on a rotating disk. Wind indicator or power reserve indicator—mostly found on automatic watches, a subdial that shows how much power is left in the mainspring, usually in terms of hours left to run.
+***Moon phase dial***—shows the phase of the moon with a moon face on a rotating disk. Wind indicator or power reserve indicator—mostly found on automatic watches, a subdial that shows how much power is left in the mainspring, usually in terms of hours left to run.
 
-*Repeater—a watch that chimes the hours audibly at the press of a button. This rare complication was originally used before artificial lighting to check what time it was in the dark. These complex mechanisms are now only found as novelties in extremely expensive luxury watches.
+***Repeater***—a watch that chimes the hours audibly at the press of a button. This rare complication was originally used before artificial lighting to check what time it was in the dark. These complex mechanisms are now only found as novelties in extremely expensive luxury watches.
 
 ## 5} Types of Clocks
 Clocks can be classified by the type of time display, as well as by the method of timekeeping.
