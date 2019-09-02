@@ -98,7 +98,7 @@ A linear clock at London's Piccadilly Circus tube station. The 24 hour band move
 ## 6} Purposes of Clock
 It is one of the basic essentials for mankind !!!!!!
 
-*Clocks in the modern world
+***Clocks in the modern world :-***
 
 Clock mechanisms are also used to drive devices such as solar trackers and astronomical telescopes, which have to turn at accurately controlled speeds to counteract the rotation of the Earth.
 
