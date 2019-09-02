@@ -11,10 +11,32 @@
 # CUSTOMER'S REQUIREMENTS 
 
 
-## CONSTRAINS
+# CONSTRAINS
 
-## OBJECTIVES
+## Size
 
-## FUNCTIONS
+## Cost
+
+## Functionality 
+
+# OBJECTIVES
+
+## Design
+
+## Gears 
+
+## Assosaries
+
+## Number type
+
+# FUNCTIONS
+
+## Working system
+
+## Alarm sysmet
+
+## Needels type
+
+## Tikking type 
 
 .
