@@ -169,5 +169,5 @@ Electrical tape (local hardware store)
 
  *e}battery -Rs 25/-*
 
-  *f} other -Rs 200/-
+  *f} other -Rs 200/-*
 
