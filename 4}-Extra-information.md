@@ -21,13 +21,13 @@
 
 
 # INNOVATIVE IDEAS
-***Use of Microphone and Speaker (which speskes out the time when you ask)***
+***Use of Microphone and Speaker (which speskes out the time when you ask)[can be used in dark room /at night]***
 
-***Use of IR sensor (when some one comes near by the time is shown -Digital)***
+***Use of IR sensor (when some one comes near by the time is shown -Digital)[can be used in low light area's also]***
 
-***Use solar panel and alkaline AAA cell (gets charged when light falls on it, which is self efficient)***
+***Use solar panel and alkaline AAA cell (gets charged when light falls on it, which is self efficient)[no replace ment of battery]***
 
-***Set desired music for alam ( option of 3 to 4 different musics )***
+***Set desired music for alam ( option of 3 to 4 different musics )[wake listening favorate music's]***
 
 # OUR AIM CUSTOMERS SATISFACTION  
 
