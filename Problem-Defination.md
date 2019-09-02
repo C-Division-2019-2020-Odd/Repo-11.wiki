@@ -32,7 +32,11 @@ The clock must be analog with needles performing a uniform circular motion
 
 ## ~Holder
 
-The clock must be mounted on the wall, hence should be with and hoder 
+The clock must be mounted on the wall, hence should be with and hoder
+
+## ~Visibility
+
+The clock must be visible in dark as well. 
 
 # OBJECTIVES
 
