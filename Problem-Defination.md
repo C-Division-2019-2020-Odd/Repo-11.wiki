@@ -1,13 +1,13 @@
 # Procedures to be followed:
 
-## Step 1;Making the Design
-**Gathering images of different type of gears which suits the best and  made sketch of it using CAD then carefully trace those gears on paper.**
-## Step 2;Gathering all the parts
-**After making sketch collect all the parts(*gears*) required in circuite and an Aurdino kit as electrical component**
+## Step 1; Making the Design
+**Gathering images of different type of gears which suits them best and  make a sketch of it using CAD then carefully trace those gears on paper.**
+## Step 2; Gathering all the parts
+**After making sketch collect all the parts(*gears*) required in the circuit and an Aurdino kit as electrical component**
 ## Step 3;Finalising
-**Connecting all the gears and electrical components in order, from the base of the clock to hour hand and then screw them to geather so that the gears dont come out**
-## Step 4;Giving a look 
-**Stick roman/english numbers and some decorative peaces of art on it then cover using glass which makes it more attractive**
+**Connecting all the gears and electrical components in order, from the base of the clock to the hour hand and then screw them together so that the gears don't come out**
+## Step 4; Giving a look 
+**Stick roman/English numbers and some decorative piece of art on it then cover using glass which makes it more attractive**
  
 # CUSTOMER'S REQUIREMENTS 
 
@@ -26,17 +26,17 @@ The cost of the clock must be 100$ *(7100rs)
 
 ## ~Functionality
 
-The clock must be analog with needels performing uniform circular motion 
+The clock must be analog with needles performing a uniform circular motion 
 
 ## ~Holder
 
-The clock must be mounted on the wall , hence should be with and hoder 
+The clock must be mounted on the wall, hence should be with and hoder 
 
 # OBJECTIVES
 
 ## ~Design
 
-The clock must be exposed of its gears.Also it should lights for night look as well.
+The clock must be exposed to its gears. Also, it should lights for night look as well.
 
 ## ~Gears 
 
@@ -44,20 +44,31 @@ It should consist of " TWIN-GEAR" mechanism which gives more precision and accur
 
 ## ~Assosaries
 
-Should consist a oscillating pendulem witg a silver frame rim attached to it.
+It should consist of an oscillating pendulum with a silver frame rim attached to it.
 
 ## ~Number type
 
-The numbers must be printed in roman format
+The numbers must be printed in a roman format
+
+## ~Noice
+
+ The ticking of the clock must be as quiet as possible.
 
 # FUNCTIONS
 
-## Working system
+## ~Working system
 
-## Alarm sysmet
+It Should be able to function on a 1.5v electrolytic cell.
 
-## Needels type
+## ~Alarm system
 
-## Tikking type 
+A buzzer must be attached so that it should ring at 12 noon and give an alert message when the battery is about to die 
 
+## ~Needles type
+
+The needles must consist of a flower cut at its extreme tip.
+
+## ~Ticking type 
+
+The needles must break during its rotation.
 .
