@@ -38,6 +38,10 @@ The clock must be mounted on the wall, hence should be with and hoder
 
 The clock must be visible in dark as well. 
 
+## ~Shape
+
+The clock must be in semi-circular in shape with its lower part extended
+
 # OBJECTIVES
 
 ## ~Design
