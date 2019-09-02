@@ -33,7 +33,7 @@ The mechanical clock was invented in the Middle Ages. Who made the first one and
 
 ## DIY-Exploding-Wall-Clock-With-Motion-Lighting/
 
-## www.instructables.com/id/Large-Stepper-CNC-Clock/
+## Instructables.com/id/Large-Stepper-CNC-Clock/
 
 
 
