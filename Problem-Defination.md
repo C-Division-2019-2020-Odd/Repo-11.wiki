@@ -64,6 +64,10 @@ The numbers must be printed in a roman format
 
  The ticking of the clock must be as quiet as possible.
 
+## ~Effeciency 
+
+The clock must be as efficient as possible in order to reduce the changing of cells.
+
 # FUNCTIONS
 
 ## ~Working system
