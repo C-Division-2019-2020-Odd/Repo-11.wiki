@@ -110,8 +110,7 @@ Main articles: Time standard and Atomic clock For some scientific work timing of
 ## 8} https://www.mpoweruk.com/images/fusees.gif
 Sn No |Parts | Mechanism | Links|Images|
 ------|-----------|-----------|------|------------
-1    | Escapement  |Distributes the impulse from the oscillator |![ESCAPEMENT](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Graham_Escapement.svg/170px-Graham_Escapement.svg.png) |
-2     | Gears       | Transmits power |https://en.wikipedia.org/wiki/Gear (gears)|![GEARS](https://previews.123rf.com/images/oksix/oksix1512/oksix151200683/49835700-steampunk-background-from-mechanical-clocks-details-over-old-metal-background-inside-the-clock-gears.jpg)| 
+1    | Escapement  |Distributes the impulse from the oscillator |https://en.wikipedia.org/wiki/Escapement (escapement) |![ESCAPEMENT](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Graham_Escapement.svg/170px-Graham_Escapement.svg.png)     | Gears       | Transmits power |https://en.wikipedia.org/wiki/Gear (gears)|![GEARS](https://previews.123rf.com/images/oksix/oksix1512/oksix151200683/49835700-steampunk-background-from-mechanical-clocks-details-over-old-metal-background-inside-the-clock-gears.jpg)| 
 3    | Balance spring | which oscillates thereby making a division of time |https://en.wikipedia.org/wiki/Balance_spring ( balance spring)|![BALANCE SPRING](https://www.mpoweruk.com/images/fusees.gif)|
 4     |synchronous motor |which turns the clock's hands through a reduction gear train.|https://en.wikipedia.org/wiki/Synchronous_motor (synchronous motor)|![MOTOR](https://images-na.ssl-images-amazon.com/images/I/61QXomVOX5L._SX425_.jpg)|
 5  | Crystal oscillator |Creates a signal with very precise frequency |https://en.wikipedia.org/wiki/Crystal_oscillator ( crystal oscillator)|![oscillator](https://circuitdigest.com/sites/default/files/projectimage_tut/Quartz-Crystal-Oscillator.png)|
