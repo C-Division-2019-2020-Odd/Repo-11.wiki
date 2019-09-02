@@ -11,6 +11,8 @@
  
 # CUSTOMER'S REQUIREMENTS 
 
+## In order to gain the trust of the client we must be able to fulfill all his basic requirements and try to makeup to his expectation...
+
 
 # CONSTRAINS
 
