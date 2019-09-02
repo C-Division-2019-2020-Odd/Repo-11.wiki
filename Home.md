@@ -155,7 +155,7 @@ n} Wires (local hardware store)
 
 o} Electrical tape (local hardware store)
 
-# Important observation
+# Important observation and outcomes
 
 ## Team spirit 
 
