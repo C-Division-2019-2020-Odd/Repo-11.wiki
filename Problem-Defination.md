@@ -14,23 +14,41 @@
 
 # CONSTRAINS
 
-## Size
+## ~Size
 
-## Cost
+The area of the clock must be l=1ft,h=1ft.
 
-## Functionality 
+A clock should be as thin as possible
 
-## Holder
+## ~Cost
+
+The cost of the clock must be 100$ *(7100rs)
+
+## ~Functionality
+
+The clock must be analog with needels performing uniform circular motion 
+
+## ~Holder
+
+The clock must be mounted on the wall , hence should be with and hoder 
 
 # OBJECTIVES
 
-## Design
+## ~Design
 
-## Gears 
+The clock must be exposed of its gears.Also it should lights for night look as well.
 
-## Assosaries
+## ~Gears 
 
-## Number type
+It should consist of " TWIN-GEAR" mechanism which gives more precision and accuracy
+
+## ~Assosaries
+
+Should consist a oscillating pendulem witg a silver frame rim attached to it.
+
+## ~Number type
+
+The numbers must be printed in roman format
 
 # FUNCTIONS
 
