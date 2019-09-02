@@ -10,7 +10,7 @@
 
 ## Our ultimate goal is to design and frame a mechanical clock which should operate on a 1.5v cell with an alarm system.The clock we are about to design should have break ticking system along with light changing system.Its gears must be exposed with a twin-gear mechanism with a silver rim at thr top along with roman numbers in it.Again the area of the clock must be 1feet x 1feet with a wall mount holder attached and a semi-circular shape along with  night visibility whose maximum cost limit is 100$*(7100rs) only!!!!.
 
-# Estimated cost (~ Rs 4000)
+# Estimated cost (~ Rs 4100)
 
 ## *a}Gears/spring  = ~Rs 550/-* 
 
@@ -20,7 +20,7 @@
 
 ## *d}metal frame/parts = ~Rs 600*
 
-## *e}battery = ~Rs 25/-*
+## *e}battery/ solar = ~Rs 400/-*
 
 ## *f} other = ~Rs 200/-*
 
