@@ -1,13 +1,13 @@
 # Procedures to be followed:
 
 ## Step 1; Making the Design
-**Gathering images of different type of gears which suits them best and  make a sketch of it using CAD then carefully trace those gears on paper.**
+**The first step starts with designing an attractive model of the product so gather images of different type of gears which suits them best and  make a sketch of it using CAD then carefully take the print with specific measurements.**
 ## Step 2; Gathering all the parts
-**After making sketch collect all the parts(*gears*) required in the circuit and an Aurdino kit as electrical component**
+**After making sketch collect all the parts(*gears*) with similar measurements and dimensions and as this is a mechatronic model we need electrical components which is satecified by Aurdino kit**
 ## Step 3;Finalising
-**Connecting all the gears and electrical components in order, from the base of the clock to the hour hand and then screw them together so that the gears don't come out**
+**After gathering all information and working procedure.  Join all the gears and motor in order and then seal the interior of the clock avoiding loosining of used parts(gear & motor).**
 ## Step 4; Giving a look 
-**Stick roman/English numbers and some decorative piece of art on it then cover using glass which makes it more attractive**
+**After the interior is ready it's time to make it look attractive so  roman /english numbers are used and some decorative art can also be used like open gear /bird's chipping from windiw etc.**
  
 # CUSTOMER'S REQUIREMENTS 
 
