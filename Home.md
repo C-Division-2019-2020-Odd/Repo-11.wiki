@@ -15,7 +15,7 @@ The mechanical clock was invented in the Middle Ages. Who made the first one and
 
 # Information sources
 
-## Following are the sources from which information is been gathered
+## Following are the sources from which information has been gathered
 
 ## 1] Wikipedia.com
 
