@@ -65,6 +65,8 @@ Most analog clocks are battery powered, some may be powered by electricity, and 
 
  ![](https://s-media-cache-ak0.pinimg.com/originals/37/fd/c6/37fdc6bcd229551e84d1bda8714abe12.jpg)
 
+ Fig 1.2; Gears
+
 ## 4} Components and Sub-Components
 The internal mechanism of a watch, excluding the face and hands, is called the movement. All mechanical watches have these five parts:
 
