@@ -157,17 +157,3 @@ Electrical tape (local hardware store)
 
 ## Important observation
 
-# Estimated cost (~ Rs 3500)
-
- *a}Gears/spring  -Rs 550/-* 
-
- *b}Drcorative items (like roman numbers/glass) -Rs 300/-*
-
- *c}electric components -Rs 1500/-*
-
- *d}metal frame/parts -Rs 600*
-
- *e}battery -Rs 25/-*
-
-  *f} other -Rs 200/-*
-
