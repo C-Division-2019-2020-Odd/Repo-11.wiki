@@ -13,7 +13,7 @@ A clock is an instrument used to measure, keep, and indicate time. The clock is 
 ## 1} The History Of Mechanical Clocks
 The mechanical clock was invented in the Middle Ages. Who made the first one and when is not known but it was around the end of the 13th century. In 1309 a clock is recorded in a church in Italy. The oldest working clock in the world is in Salisbury Cathedral.
 
-# Information sources
+# 2} Information sources
 
 ## Following are the sources from which information has been gathered
 
@@ -27,7 +27,7 @@ The mechanical clock was invented in the Middle Ages. Who made the first one and
 
 ## 5] Brainly.com
 
-# DIY Projects 
+# 3} DIY Projects 
 
 ## Infinity-Mirror-Clock-1/
 
@@ -38,17 +38,17 @@ The mechanical clock was invented in the Middle Ages. Who made the first one and
 
 
 
-# Existing Problems and their solutions
+# 4} Existing Problems and their solutions
 
-## 2} Operation/Working
+## a} Operation/Working
 All modern clocks use oscillation. Although the mechanisms they use vary, all oscillating clocks, mechanical, digital and atomic, work similarly and can be divided into analogous parts. They consist of an object that repeats the same motion over and over again, an oscillator, with a precisely constant time interval between each repetition, or 'beat'. Attached to the oscillator is a controller device, which sustains the oscillator's motion by replacing the energy it loses to friction and converts its oscillations into a series of pulses. The pulses are then counted by some type of counter, and the number of counts is converted into convenient units, usually seconds, minutes, hours, etc. Finally, some kind of indicator displays the result in a human-readable form. (link: )
 
 
 
-## The Gears Put to Work
+## b} The Gears Put to Work
 Most analog clocks are battery powered, some may be powered by electricity, and there are still clocks made that work on mechanical power, or the winding and controlled release of the wound-up pressure.
 
-## 3} Power source
+## c} Working principle
 (1)**In mechanical clocks**, the power source is typically either a weight suspended from a cord or chain wrapped around a pulley, sprocket or drum; or a spiral spring called a mainspring. Mechanical clocks must be wound periodically, usually by turning a knob or key or by pulling on the free end of the chain, to store energy in the weight or spring to keep the clock running.
 
 (2)**In electric clocks**, the power source is either a battery or the AC power line. In clocks that use AC power, a small backup battery is often included to keep the clock running.
@@ -67,12 +67,12 @@ Most analog clocks are battery powered, some may be powered by electricity, and 
 
  Fig 1.2; Gears
 
-## 4} Components and Sub-Components
+## 5} Components and Sub-Components
 The internal mechanism of a watch, excluding the face and hands, is called the movement. All mechanical watches have these five parts:
 
 A mainspring, which stores mechanical energy to power the watch.
 
-A gear train, called the wheel train, which has the dual function of transmitting the force of the mainspring to the balance wheel and adding up the swings of the balance wheel to get units of seconds, minutes, and hours. A separate part of the gear train, called the keyless work, allows the user to wind the mainspring and enables the hands to be moved to set the time.
+A gear train called the wheel train, which has the dual function of transmitting the force of the mainspring to the balance wheel and adding up the swings of the balance wheel to get units of seconds, minutes, and hours. A separate part of the gear train, called the keyless work, allows the user to wind the mainspring and enables the hands to be moved to set the time.
 
 A balance wheel, which oscillates back and forth. Each swing of the balance wheel takes precisely the same amount of time. This is the timekeeping element in the watch.
 
@@ -92,14 +92,14 @@ An indicating dial, usually a traditional clock face with rotating hands, to dis
 
 ***Repeater***—a watch that chimes the hours audibly at the press of a button. This rare complication was originally used before artificial lighting to check what time it was in the dark. These complex mechanisms are now only found as novelties in extremely expensive luxury watches.
 
-## 5} Types of Clocks
+## 6} Types of Clocks
 Clocks can be classified by the type of time display, as well as by the method of timekeeping.
 
 A modern quartz clock with a 24-hour face
 
 A linear clock at London's Piccadilly Circus tube station. The 24 hour band moves across the static map, keeping pace with the apparent movement of the sun above ground, and a pointer fixed on London points to the current time. Analog clocks usually use a clock face which indicates time using rotating pointers called "hands" on a fixed numbered dial or dials. The standard clock face, known universally throughout the world, has a short "hour hand" which indicates the hour on a circular dial of 12 hours, making two revolutions per day, and a longer "minute hand" which indicates the minutes in the current hour on the same dial, which is also divided into 60 minutes. It may also have a "second hand" which indicates the seconds in the current minute. The only other widely used clock face today is the 24-hour analog dial, because of the use of 24 hour time in military organizations and timetables. Before the modern clock face was standardized during the Industrial Revolution, many other face designs were used throughout the years, including dials divided into 6, 8, 10, and 24 hours.
 
-## 6} Purposes of Clock
+## 7} Purposes of Clock
 It is one of the basic essentials for mankind !!!!!!
 
 ***Clocks in the modern world :-***
@@ -108,10 +108,10 @@ Clock mechanisms are also used to drive devices such as solar trackers and astro
 
 Most digital computers depend on an internal signal at constant frequency to synchronize processing; this is referred to as a clock signal. (A few research projects are developing CPUs based on asynchronous circuits.) Some equipment, including computers, also maintains time and date for use as required; this is referred to as time-of-day clock, and is distinct from the system clock signal, although possibly based on counting its cycles.
 
-## 7} Time standards
+## 8} Time standards
 Main articles: Time standard and Atomic clock For some scientific work timing of the utmost accuracy is essential. It is also necessary to have a standard of the maximum accuracy against which working clocks can be calibrated. An ideal clock would give the time to unlimited accuracy, but this is not realisable. Many physical processes, in particular including some transitions between atomic energy levels, occur at exceedingly stable frequency; counting cycles of such a process can give a very accurate and consistent time—clocks which work this way are usually called atomic clocks. Such clocks are typically large, very expensive, require a controlled environment, and are far more accurate than required for most purposes; they are typically used in a standards laboratory.
 
-## 8} Essential components and there discription
+## 9} Essential components and there description
 
 Sn No |Parts | Mechanism | Links|Images|
 ------|-----------|-----------|------|------------
@@ -123,40 +123,47 @@ Sn No |Parts | Mechanism | Links|Images|
 6         | Resonator | It is a device which exhibits resonance behavior |https://en.wikipedia.org/wiki/Resonator (resonator)|![resonator](https://www.universetoday.com/wp-content/uploads/2019/06/Inside_QuartzCrystal-Tuningfork.jpg)|
 7        |  Integrated circuits | is a set of electronic circuits on one small flat piece |https://en.wikipedia.org/wiki/Integrated_circuit (integrated chip)|![IC](https://images-na.ssl-images-amazon.com/images/I/41Go0f-SlQL._SX425_.jpg) |
 
-# 9} Hints and Ideas 
+# 10} Hints and Ideas 
 
 ## Tolls Required
 
-Wood board MIN 21x21cm and 1.8cm thickness (local hardware store) 
+a} Wood board MIN 21x21cm and 1.8cm thickness (local hardware store) 
 
-Wood finish (local hardware store) 
+b} Wood finish (local hardware store) 
 
-Plywood (local hardware store) 
+c} Plywood (local hardware store) 
 
-Wood glue: https://amzn.to/2E8Baus
+d} Wood glue: https://amzn.to/2E8Baus
 
-Super glue https://amzn.to/2PeaXM7
+e} Super glue https://amzn.to/2PeaXM7
 
-Clock Mechanism https://amzn.to/2PcL13u
+f} Clock Mechanism https://amzn.to/2PcL13u
 
-1x AA Battery (local hardware store) 
+g} 1x AA Battery (local hardware store) 
 
-NPN Transistor https://amzn.to/2Pdg1QA
+i} NPN Transistor https://amzn.to/2Pdg1QA
 
-IP20 RGBW LED strip https://amzn.to/2U2W6rg
+j} IP20 RGBW LED strip https://amzn.to/2U2W6rg
 
-2x 18650 3000+ mAh protected Li-Ion batteries https://amzn.to/2Sq0U8I
+k} 2x 18650 3000+ mAh protected Li-Ion batteries https://amzn.to/2Sq0U8I
 
-DIY battery box https://amzn.to/2DTgCoS
+l} DIY battery box https://amzn.to/2DTgCoS
 
-HC-SR501 Motion sensor https://amzn.to/2QBSON7
+m} HC-SR501 Motion sensor https://amzn.to/2QBSON7
 
-Wires (local hardware store) 
+n} Wires (local hardware store) 
 
-Electrical tape (local hardware store)
+o} Electrical tape (local hardware store)
 
-## Important observation
+# Important observation
 
+## Team spirit 
+
+## Conceptual learning 
+
+## Exploring new ideas
+
+## Applying knowledge to practical scenario 
 # Estimated cost (~ Rs 4000/-)
 
  *a}Gears/spring =~  Rs 550/-* 
