@@ -106,7 +106,7 @@ A linear clock at London's Piccadilly Circus tube station. The 24 hour band move
 
 ![h](https://c8.alamy.com/comp/M97DDF/clock-icons-set-black-flat-collection-of-different-clocks-M97DDF.jpg)
 
-Fig 1.4 components
+Fig 1.4 Types of clocks
 
 ## 7} Purposes of Clock
 It is one of the basic essentials for mankind !!!!!!
@@ -122,7 +122,8 @@ Main articles: Time standard and Atomic clock For some scientific work timing of
 
 ![world clock](https://is4-ssl.mzstatic.com/image/thumb/Purple69/v4/61/7e/9f/617e9f2e-e6a7-21df-5eec-4a0bbaafcb1f/mzl.jjwchmwm.jpg/750x750bb.jpeg)
 
-fig 1.5 time standerds
+fig 1.5 Time standerds
+
 ## 9} Essential components and there description
 
 Sn No |Parts | Mechanism | Links|Images|
