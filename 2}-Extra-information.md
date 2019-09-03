@@ -26,6 +26,8 @@
 
 
 # INNOVATIVE IDEAS
+
+![h](https://www.medicalplasticsnews.com/downloads/5732/download/Innovation.jpg?cb=bfb818774e1239095ea49c1471a8f705&w=640.jpg)
 ***Use of Microphone and Speaker (which speskes out the time when you ask)[can be used in dark/at night]***
 
 ***Use of IR sensor (when some one comes near by the time is shown by switching on the led facing the neadels/Digital display is shown)[can be used in low light area's also]***
