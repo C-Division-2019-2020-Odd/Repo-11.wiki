@@ -84,6 +84,7 @@ An indicating dial, usually a traditional clock face with rotating hands, to dis
 ![components](https://www.techprevue.com/wp-content/uploads/2017/03/buy-electronic-components.jpg)
 
 Fig 1.3 components
+
 ***Calendar***—displays the date, and often the weekday, month, and year. Simple calendar watches do not account for the different lengths of the months, requiring the user to reset the date 5 times a year, but perpetual calendar watches account for this and even leap years.[6] An annual calendar does not make the leap year adjustment and treats February as a 30-day month, so the date must be reset on March 1 every year when it incorrectly says February 29 or 30.
 
 ***Alarm***—a bell or buzzer that can be set to go off at a given time.
