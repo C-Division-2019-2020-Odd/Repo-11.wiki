@@ -9,7 +9,18 @@
 
 ***Tactile clocks*** :People with imperfect vision or blindness can also use clocks that are producing physical representation of the numbers on their surfaces, either as standard numbers or in blind text code.
 
-***Multi Display clocks*** :This type of clock can be either analogue or digital, and their main feature is ability to show multiple time zones, have multiple faces, or use several time standards.
+***Multi Display clocks*** :This type of clock can be either analogue or digital, and their main feature is ability to show multiple time zones, have multiple faces, or use several time standards.# Procedures to be followed:
+
+## Step 1; Making the Design
+**The first step starts with designing an attractive model of the product so gather images of different type of gears which suits them best and  make a sketch of it using CAD then carefully take the print with specific measurements.**
+## Step 2; Gathering all the parts
+**After making sketch collect all the parts(*gears*) with similar measurements and dimensions and as this is a mechatronic model we need electrical components which is satecified by Aurdino kit**
+## Step 3;Finalising
+**After gathering all information and working procedure.  Join all the gears and motor in order and then seal the interior of the clock avoiding loosining of used parts(gear & motor).**
+## Step 4; Giving a look 
+**After the interior is ready it's time to make it look attractive so  roman /english numbers are used and some decorative art can also be used like open gear /bird's chipping from windiw etc.**
+
+
 
 
 # ALTERNATIVES
