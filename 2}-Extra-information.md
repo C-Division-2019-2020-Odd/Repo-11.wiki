@@ -1,4 +1,6 @@
 # DIFFERENT TYPES OF CLOCK
+
+![h](https://www.swisstimehouse.com/modules/jscomposer/uploads/Shops/144A0102-a.jpg)
 ***Analog Clocks*** :A clock or watch is called "analog" when it has moving hands and (usually) hours marked from 1 to 12 to show you the time.[https://www.mathsisfun.com/definitions/analog-clock-or-watch.html](analog)
  
 ***Digital clocks*** :A digital clock is a type of clock that displays the time digitally (i.e. in numerals or other symbols), as opposed to an analog clock, where the time is indicated by the positions of rotating hands.[https://www.mathsisfun.com/definitions/digital-clock-or-watch.html](digital)
