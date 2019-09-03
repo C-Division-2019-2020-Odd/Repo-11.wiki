@@ -80,6 +80,7 @@ An escapement mechanism, which has the dual function of keeping the balance whee
 
 An indicating dial, usually a traditional clock face with rotating hands, to display the time in a human-readable form. Additional functions on a watch besides the basic timekeeping ones are traditionally called complications. Mechanical watches may have these complications: Automatic winding or self-winding—in order to eliminate the need to wind the watch, this device winds the watch's mainspring automatically using the natural motions of the wrist, with a rotating-weight mechanism.
 
+![components](https://www.techprevue.com/wp-content/uploads/2017/03/buy-electronic-components.jpg)
 ***Calendar***—displays the date, and often the weekday, month, and year. Simple calendar watches do not account for the different lengths of the months, requiring the user to reset the date 5 times a year, but perpetual calendar watches account for this and even leap years.[6] An annual calendar does not make the leap year adjustment and treats February as a 30-day month, so the date must be reset on March 1 every year when it incorrectly says February 29 or 30.
 
 ***Alarm***—a bell or buzzer that can be set to go off at a given time.
