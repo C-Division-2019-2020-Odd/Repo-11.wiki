@@ -22,6 +22,9 @@
 *2} https://www.instructables.com/id/How-to-Run-a-Battery-Clock-on-Solar-Power/*
 
 
+*3} https://www.instructables.com/id/Lord-Vetinari-Clock/
+
+
 # INNOVATIVE IDEAS
 ***Use of Microphone and Speaker (which speskes out the time when you ask)[can be used in dark/at night]***
 
