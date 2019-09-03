@@ -99,6 +99,8 @@ A modern quartz clock with a 24-hour face
 
 A linear clock at London's Piccadilly Circus tube station. The 24 hour band moves across the static map, keeping pace with the apparent movement of the sun above ground, and a pointer fixed on London points to the current time. Analog clocks usually use a clock face which indicates time using rotating pointers called "hands" on a fixed numbered dial or dials. The standard clock face, known universally throughout the world, has a short "hour hand" which indicates the hour on a circular dial of 12 hours, making two revolutions per day, and a longer "minute hand" which indicates the minutes in the current hour on the same dial, which is also divided into 60 minutes. It may also have a "second hand" which indicates the seconds in the current minute. The only other widely used clock face today is the 24-hour analog dial, because of the use of 24 hour time in military organizations and timetables. Before the modern clock face was standardized during the Industrial Revolution, many other face designs were used throughout the years, including dials divided into 6, 8, 10, and 24 hours.
 
+![h](https://c8.alamy.com/comp/M97DDF/clock-icons-set-black-flat-collection-of-different-clocks-M97DDF.jpg)
+
 ## 7} Purposes of Clock
 It is one of the basic essentials for mankind !!!!!!
 
@@ -110,6 +112,8 @@ Most digital computers depend on an internal signal at constant frequency to syn
 
 ## 8} Time standards
 Main articles: Time standard and Atomic clock For some scientific work timing of the utmost accuracy is essential. It is also necessary to have a standard of the maximum accuracy against which working clocks can be calibrated. An ideal clock would give the time to unlimited accuracy, but this is not realisable. Many physical processes, in particular including some transitions between atomic energy levels, occur at exceedingly stable frequency; counting cycles of such a process can give a very accurate and consistent time—clocks which work this way are usually called atomic clocks. Such clocks are typically large, very expensive, require a controlled environment, and are far more accurate than required for most purposes; they are typically used in a standards laboratory.
+
+![world clock](https://is4-ssl.mzstatic.com/image/thumb/Purple69/v4/61/7e/9f/617e9f2e-e6a7-21df-5eec-4a0bbaafcb1f/mzl.jjwchmwm.jpg/750x750bb.jpeg)
 
 ## 9} Essential components and there description
 
