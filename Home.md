@@ -65,6 +65,7 @@ Most analog clocks are battery powered, some may be powered by electricity, and 
 
  ![](https://s-media-cache-ak0.pinimg.com/originals/37/fd/c6/37fdc6bcd229551e84d1bda8714abe12.jpg)
 
+
  Fig 1.2; Gears
 
 ## 5} Components and Sub-Components
@@ -102,6 +103,8 @@ A linear clock at London's Piccadilly Circus tube station. The 24 hour band move
 
 ![h](https://c8.alamy.com/comp/M97DDF/clock-icons-set-black-flat-collection-of-different-clocks-M97DDF.jpg)
 
+Fig 1.3 components
+
 ## 7} Purposes of Clock
 It is one of the basic essentials for mankind !!!!!!
 
@@ -116,6 +119,7 @@ Main articles: Time standard and Atomic clock For some scientific work timing of
 
 ![world clock](https://is4-ssl.mzstatic.com/image/thumb/Purple69/v4/61/7e/9f/617e9f2e-e6a7-21df-5eec-4a0bbaafcb1f/mzl.jjwchmwm.jpg/750x750bb.jpeg)
 
+fig 1.4 time standerds
 ## 9} Essential components and there description
 
 Sn No |Parts | Mechanism | Links|Images|
