@@ -195,6 +195,8 @@ Tardy. French Clocks the World Over. Part I and II. Translated with the assistan
 Yoder, Joella Gerstmeyer. Unrolling Time: Christiaan Huygens and the Mathematization of Nature. New York: Cambridge University Press (1988).
 Zea, Philip, & Robert Cheney. Clock Making in New England: 1725–1825. Old Sturbridge Village (1992).
 
+Fig 1.1;https://www.bing.com/images/search?view=detailV2&ccid=e90Lpi0f&id=0652392C4B200CDCF3832471DDF767EE41DF4F98&thid=OIP.e90Lpi0fj1EBLyOLZ23nBwHaEK&mediaurl=https%3a%2f%2fcdn.pixabay.com%2fphoto%2f2014%2f11%2f17%2f03%2f45%2fwall-clocks-534267_640.jpg&exph=360&expw=640&q=images+of+clock&simid=608047444092911835&selectedIndex=12&ajaxhist=0
+
 
 
 
