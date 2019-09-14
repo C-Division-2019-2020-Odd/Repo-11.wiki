@@ -49,13 +49,13 @@
 
 
 # MORPHOLOGICAL CHART
-| FUNCTIONS | MEAN 1| MEAN 2| MEAN 3| MEAN 4 |
+| FUNCTIONS | MEAN 1 | MEAN 2 | MEAN 3 | MEAN 4 |
 |------------|------|-------|-------|---------|
 |1} Hanging the clock    |  ![vb](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/wallmounted2.jpeg)  |![hg](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/wall%20mounted1.jpg)  | ![nm](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/wall%20mounted3.jpg)    |     ![gf](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/wallmounted4.jpg)  |
 |2}  Display time      |   |        |      |         |
 |3} Hour,Minute ans Second's Representatio        |        |        |       |        |
 |4}  Indicate at every hour          |         |       |      |       |
-|5}  visible at dark             |        |            |         |       |
+|5}  visible at dark             |  ![fd](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/visibleclock1.jpg)      |     ![tr](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/visibleclock2.jpg)       |      -----------------   |    -------   |
 |6}   Pendulum          |              |       |      |   |
 |7}  set time           |             |         |        |          |
 |8}  Clock shape            |     ![nb](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/shape1.jpg)       |       ![hg](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/shape2.jpg)  |       ![hg](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/shape3.jpg)    |       ![fd](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/shape4.jpg) |
