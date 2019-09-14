@@ -54,7 +54,7 @@
 |1} Hanging the clock    |  ![vb](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/wallmounted2.jpeg)  |![hg](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/wall%20mounted1.jpg)  | ![nm](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/wall%20mounted3.jpg)    |     ![gf](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/wallmounted4.jpg)  |
 |2}  Display time      |   |        |      |         |
 |3} Hour,Minute ans Second's Representatio        |        |        |       |        |
-|4}  Indicate at every hour          |         |       |      |       |
+|4}  Indicate at every hour          | ![hg](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/indicator1.jpg)        |      ![hf](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/indicator2.jpg) |    ![tr](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/indicator3.jfif)  |   -------- |
 |5}  visible at dark             |  ![fd](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/visibleclock1.jpg)      |     ![tr](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/visibleclock2.jpg)       |      -----------------   |    -------   |
 |6}   Pendulum          |              |       |      |   |
 |7}  set time           |             |         |        |          |
