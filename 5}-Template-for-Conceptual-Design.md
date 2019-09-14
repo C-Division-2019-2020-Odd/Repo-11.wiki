@@ -51,7 +51,13 @@
 # MORPHOLOGICAL CHART
 | FUNCTIONS | MEAN 1| MEAN 2| MEAN 3| MEAN 4 |
 |------------|------|-------|-------|---------|
-|1}    WALL MOUNTED      |     NAIL |    MAGNET    | BY THREAD      | HOOK       |
-|2}       DISPLAY HOUR HAND   |   |        |      |         |
-|3}       DISPLAY MINUTE HAND  |        |        |       |        |
-|4}            |         |       |      |       |
+|1} Hanging the clock    |     NAIL |    MAGNET    | BY THREAD      | HOOK       |
+|2}  Display time      |   |        |      |         |
+|3} Hour,Minute ans Second's Representatio        |        |        |       |        |
+|4}  Indicate at every hour          |         |       |      |       |
+|5}  visible at dark             |        |            |         |       |
+|6}   Pendulum          |              |       |      |   |
+|7}  set time           |             |         |        |          |
+|8}  Clock shape            |            |         |           |        |
+|9}  start and stop the clock        |                |              |          |             |
+|10}  carrying the clock         |               |              |          |                |
