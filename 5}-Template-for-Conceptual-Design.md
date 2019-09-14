@@ -22,7 +22,7 @@
 
 # LIST OF THE FUNCTIONS OF THE SYSTEM
 
-            
+|    FUNCTIONS           |            
 |---------------|
 | 1)Wall mounted            | 
 | 2)A hook at the back to fix the clock on wall    |
@@ -42,4 +42,17 @@
 
 
 
+
+
+# GLASS BOX
+
+
+
+
 # MORPHOLOGICAL CHART
+| FUNCTIONS | MEAN 1| MEAN 2| MEAN 3| MEAN 4 |
+|------------|------|-------|-------|---------|
+|1}          |      |        |       |        |
+|2}          |     |          |      |         |
+|3}         |        |        |       |        |
+|4}            |         |       |      |       |
