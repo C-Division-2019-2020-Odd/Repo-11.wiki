@@ -53,7 +53,7 @@
 # MORPHOLOGICAL CHART
 | FUNCTIONS | MEAN 1| MEAN 2| MEAN 3| MEAN 4 |
 |------------|------|-------|-------|---------|
-|1}          |      |        |       |        |
-|2}          |     |          |      |         |
-|3}         |        |        |       |        |
+|1}    WALL MOUNTED      |     NAIL |    MAGNET    | BY THREAD      | HOOK       |
+|2}       DISPLAY HOUR HAND   |   |        |      |         |
+|3}       DISPLAY MINUTE HAND  |        |        |       |        |
 |4}            |         |       |      |       |
