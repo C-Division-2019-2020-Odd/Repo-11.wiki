@@ -51,7 +51,7 @@
 # MORPHOLOGICAL CHART
 | FUNCTIONS | MEAN 1| MEAN 2| MEAN 3| MEAN 4 |
 |------------|------|-------|-------|---------|
-|1} Hanging the clock    |     NAIL |    MAGNET    | BY THREAD      | HOOK       |
+|1} Hanging the clock    |  ![vb](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/wallmounted2.jpeg)  |![hg](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/wall%20mounted1.jpg)  | ![nm](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/wall%20mounted3.jpg)    |     ![gf](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/wallmounted4.jpg)  |
 |2}  Display time      |   |        |      |         |
 |3} Hour,Minute ans Second's Representatio        |        |        |       |        |
 |4}  Indicate at every hour          |         |       |      |       |
