@@ -1,8 +1,8 @@
 |INPUTS|OUTPUTS|
 |--------|--------|
 | Electricity  | Dispaly the time   |
-|Set the time   |Swing pendulum        |
-|Set Alarm     |  Ring alarm   |
+|User Interface  |Swing pendulum        |
+|      |  Ring alarm   |
 
 
 
