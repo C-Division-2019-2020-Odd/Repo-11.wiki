@@ -20,9 +20,9 @@
 
 
 
-# FUNCTION LIST
+# LIST OF THE FUNCTIONS OF THE SYSTEM
 
-|               |            
+            
 |---------------|
 | 1)Wall mounted            | 
 | 2)A hook at the back to fix the clock on wall    |
