@@ -1,3 +1,4 @@
+#LIST OF INPUTS AND OUTPUTS
 |INPUTS|OUTPUTS|
 |--------|--------|
 | Electricity  | Dispaly the time   |
