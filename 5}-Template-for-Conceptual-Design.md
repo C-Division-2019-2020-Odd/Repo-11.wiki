@@ -56,11 +56,11 @@
 |3} Hour,Minute ans Second's Representatio        |        |        |       |        |
 |4}  Indicate at every hour          | ![hg](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/indicator1.jpg)        |      ![hf](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/indicator2.jpg) |    ![tr](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/indicator3.jfif)  |   -------- |
 |5}  visible at dark             |  ![fd](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/visibleclock1.jpg)      |     ![tr](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/visibleclock2.jpg)       |      -----------------   |    -------   |
-|6}   Pendulum          |              |       |      |   |
+|6}   Pendulum          | ![iu](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/pendulum1.jpg)             |     ![rt](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/clockpendulum2.jfif)  |    ![ws](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/clockpendulum5.gif)  |  ![yt](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/clockpendulum6.gif) |
 |7}  set time           |             |         |        |          |
 |8}  Clock shape            |     ![nb](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/shape1.jpg)       |       ![hg](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/shape2.jpg)  |       ![hg](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/shape3.jpg)    |       ![fd](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/shape4.jpg) |
 |9}  start and stop the clock        |   ![jh](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/switch%201.jpg)             |       ![jg](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/switch%202.jpg)       |     ![uy](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/switch3.webp)     |             |
-|10}  carrying the clock         |               |              |          |                |
+|10}  carrying the clock         | ![tr](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/handles1.jfif)              |  ![re](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/handle2.jpg)            |     ![re](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/handle3.jpg)     |                |
 
 
 
