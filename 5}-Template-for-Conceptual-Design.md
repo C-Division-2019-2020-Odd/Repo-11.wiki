@@ -9,7 +9,7 @@
 
 
 
-# BLACK Box
+# BLACK BOX
 
 ![https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/BLACK%20BOX%20(1).png](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/BLACK%20BOX%20(1).png)
 
@@ -33,7 +33,7 @@
 |7)set time|
 |8)Clock shape|
 |9) start and stop the clock|
-|4|10)carrying the clock|
+|10)carrying the clock|
 
 
 # FUNCTION TREE
