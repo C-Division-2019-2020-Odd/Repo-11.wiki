@@ -57,7 +57,7 @@
 |4}  Indicate at every hour          | ![hg](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/indicator1.jpg)        |      ![hf](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/indicator2.jpg) |    ![tr](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/indicator3.jfif)  |   -------- |
 |5}  visible at dark             |  ![fd](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/visibleclock1.jpg)      |     ![tr](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/visibleclock2.jpg)       |      -----------------   |    -------   |
 |6}   Pendulum          | ![iu](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/pendulum1.jpg)             |     ![rt](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/clockpendulum2.jfif)  |    ![ws](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/clockpendulum5.gif)  |  ![yt](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/clockpendulum6.gif) |
-|7}  set time           |             |         |        |          |
+|7}  set time           | ![we](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/winding-a-watch.jpg)            |      ![er](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/settime.jpg)   |   ![re](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/screw%201.jpg)     |          |
 |8}  Clock shape            |     ![nb](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/shape1.jpg)       |       ![hg](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/shape2.jpg)  |       ![hg](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/shape3.jpg)    |       ![fd](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/shape4.jpg) |
 |9}  start and stop the clock        |   ![jh](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/switch%201.jpg)             |       ![jg](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/switch%202.jpg)       |     ![uy](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/switch3.webp)     |             |
 |10}  carrying the clock         | ![tr](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/handles1.jfif)              |  ![re](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/handle2.jpg)            |     ![re](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/handle3.jpg)     |   ![ty](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/handle4.jpeg)             |
@@ -67,3 +67,11 @@
 
 
 # Conceptual design
+![tr](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/design1.jfif)
+
+
+![de](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/design3.jfif)
+
+![re](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/design4.jfif)
+
+![yt](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/design2.jfif)
