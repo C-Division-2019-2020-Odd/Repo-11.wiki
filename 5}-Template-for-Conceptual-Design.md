@@ -26,7 +26,7 @@
 |---------------|
 | 1)Hanging the clock           | 
 | 2)Display time  |
-| 3)Hour,Minute ans Second's Representation|
+| 3)Hour,Minute and Second's Representation|
 | 4)Indicate at every hour|
 |5)visible at dark|
 |6)Pendulum|
