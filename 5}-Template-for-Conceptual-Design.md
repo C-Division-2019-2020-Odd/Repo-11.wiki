@@ -33,7 +33,7 @@
 |7)set time|
 |8)Clock shape|
 |9) start and stop the clock|
-|10)carrying the clock|
+|4|10)carrying the clock|
 
 
 # FUNCTION TREE
@@ -41,7 +41,18 @@
 ![https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/FUNCTION%20TREE.png](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/FUNCTION%20TREE.png)
 
 
-
+# USER SYSTEM INTERFACE
+|SI NO|USER| SI NO|SYSTEM|
+|-----|-----|-----|------|
+|1| SWITCH ON AND OFF|1| RECIEVES ELECTRIC ENERGY/ REMOVE ELECTRICITY|
+|2| SET TIME|2| DISPLAY HOUR|
+||          |3|DISPLAY MINUTE|
+||       | 4|   DISPLAY SECOND'S|
+|3| SET DATE     |5  |DISPLAY DATE|
+|4| SET ALARM|6| RING ALARM|
+||       |7|   VISIBLE AT NIGHT|
+||       |8|    SWING PENDULUM|
+||    |9|INDICATES AFTER EVERY HOUR|
 # GLASS BOX
 ![https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/Untitled.png](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/Untitled.png)
 
