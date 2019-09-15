@@ -9,7 +9,7 @@
 
 
 
-# BLOCK Box
+# BLACK Box
 
 ![https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/BLACK%20BOX%20(1).png](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/BLACK%20BOX%20(1).png)
 
@@ -53,6 +53,8 @@
 ||       |7|   VISIBLE AT NIGHT|
 ||       |8|    SWING PENDULUM|
 ||    |9|INDICATES AFTER EVERY HOUR|
+|5|SWITCH OFF|10|POWER SUPPLY IS CUT|
+||       |11|CLOCK STOPS WORKING| 
 # GLASS BOX
 ![https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/Untitled.png](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/Untitled.png)
 
