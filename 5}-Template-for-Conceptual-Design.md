@@ -1,4 +1,4 @@
-#LIST OF INPUTS AND OUTPUTS
+# LIST OF INPUTS AND OUTPUTS
 |INPUTS|OUTPUTS|
 |--------|--------|
 | Electricity  | Dispaly the time   |
