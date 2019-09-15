@@ -60,7 +60,7 @@
 |7}  set time           |             |         |        |          |
 |8}  Clock shape            |     ![nb](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/shape1.jpg)       |       ![hg](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/shape2.jpg)  |       ![hg](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/shape3.jpg)    |       ![fd](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/shape4.jpg) |
 |9}  start and stop the clock        |   ![jh](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/switch%201.jpg)             |       ![jg](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/switch%202.jpg)       |     ![uy](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/switch3.webp)     |             |
-|10}  carrying the clock         | ![tr](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/handles1.jfif)              |  ![re](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/handle2.jpg)            |     ![re](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/handle3.jpg)     |                |
+|10}  carrying the clock         | ![tr](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/handles1.jfif)              |  ![re](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/handle2.jpg)            |     ![re](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/handle3.jpg)     |   ![ty](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/handle4.jpeg)             |
 
 
 
