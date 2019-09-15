@@ -1,9 +1,10 @@
 # LIST OF INPUTS AND OUTPUTS
 |INPUTS|OUTPUTS|
 |--------|--------|
-| Electricity  | Dispaly the time   |
-|User Interface settings  |Swing pendulum        |
-|      |  Ring alarm   |
+| Electricity  | Sound eneargy   |
+|              | light eneargy |
+|User Interface settings  |   Dispaly the time      |
+|      | Swing pendulum  |
 
 
 
@@ -66,7 +67,7 @@
 | FUNCTIONS | MEAN 1 | MEAN 2 | MEAN 3 | MEAN 4 |
 |------------|------|-------|-------|---------|
 |1} Hanging the clock    |  ![vb](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/wallmounted2.jpeg)  |![hg](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/wall%20mounted1.jpg)  | ![nm](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/wall%20mounted3.jpg)    |     ![gf](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/wallmounted4.jpg)  |
-|2}  Display time      | ![de](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/display%20time%202.bmp)  |        ![de](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/display%20time1.jpg)|    ![re](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/display4.jpg)  |         |
+|2}  Mechanism    |          |              |          |         |
 |3} Hour,Minute and Second's Representation        |   ![dr](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/CLOCKHANDS.jpg)     |    ![ws](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/s-l640.png)    |       |        |
 |4}  Indicate at every hour          | ![hg](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/indicator1.jpg)        |      ![hf](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/indicator2.jpg) |    ![tr](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/indicator3.jfif)  |   -------- |
 |5}  visible at dark             |  ![fd](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/visibleclock1.jpg)      |     ![tr](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/visibleclock2.jpg)       |      -----------------   |    -------   |
