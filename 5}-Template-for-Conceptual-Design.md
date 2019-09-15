@@ -74,4 +74,6 @@
 
 ![re](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/design4.jfif)
 
+![gy](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/fig3.jfif)
+
 ![yt](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/design2.jfif)
