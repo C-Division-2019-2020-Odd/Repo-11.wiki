@@ -32,6 +32,24 @@
 
 ## ***There fore the best concept is-***
 
+## JUSTIFICATION :
+
+|Design NO.|Objective|Scores given|Justification|
+|----------|---------|------------|-------------|
+|Design 1 | | | |
+|Design 2 | | | |
+|Design 3 | | | |
+|Design 4 | | | |
+
+## ***The best design is***
+
+
+
+
+
+
+
+
 
 
 
