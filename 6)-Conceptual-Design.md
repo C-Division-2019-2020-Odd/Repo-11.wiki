@@ -17,3 +17,22 @@
 |3.|          |         |
 |4.|          |         |
 |5.|          |         | 
+
+## Pugh chart
+|Objectives|Design 1|Design 2|Design 3|Design 4|
+|----------|--------|--------|---------|-------|
+|          |        |        |         |       |
+|          |        |        |         |       |
+|          |        |        |         |       |
+|          |        |        |         |       |
+|          |        |        |         |       | 
+| Score +  |        |        |         |       |
+| Score -  |        |        |         |       | 
+|  Total   |        |        |         |       | 
+
+***the best concept is***
+
+
+
+
+
