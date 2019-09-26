@@ -10,10 +10,10 @@
 |5|
 
 ## Assign weightage for the above objectives
-|Objectives|weightage|
-|----------|---------|
-|          |         |
-|          |         |
-|          |         |
-|          |         |
-|          |         | 
+|NO|Objectives|weightage|
+|--|--------|---------|
+|1.|          |         |
+|2.|          |         |
+|3.|          |         |
+|4.|          |         |
+|5.|          |         | 
