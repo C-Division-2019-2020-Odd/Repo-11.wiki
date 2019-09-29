@@ -1,30 +1,30 @@
 # CONCEPTUAL DESIGN
  
  ## Objectives
-| |
-|--|
-|1|
-|2|
-|3|
-|4|
-|5|
+|||
+|--|--|
+|1|Eneargy Source|
+|2|Cost|
+|3|User Friendly|
+|4|Display|
+|5||
 
 ## Assign weightage for the above objectives
 |NO|Objectives|weightage|
 |--|--------|---------|
-|1.|          |         |
-|2.|          |         |
-|3.|          |         |
-|4.|          |         |
+|1.| Eneargy Source         |         |
+|2.|  Cost        |         |
+|3.|  User Friendly        |         |
+|4.| Display         |         |
 |5.|          |         | 
 
 ## Pugh chart
 |Objectives|Design 1|Design 2|Design 3|Design 4|
 |----------|--------|--------|---------|-------|
-|          |        |        |         |       |
-|          |        |        |         |       |
-|          |        |        |         |       |
-|          |        |        |         |       |
+| Eneargy Source         |        |        |         |       |
+| Cost         |        |        |         |       |
+| User Friendly         |        |        |         |       |
+| Display         |        |        |         |       |
 |          |        |        |         |       | 
 | Score +  |        |        |         |       |
 | Score -  |        |        |         |       | 
