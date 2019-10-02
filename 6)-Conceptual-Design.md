@@ -12,23 +12,23 @@
 ## Assign weightage for the above objectives
 |NO|Objectives|weightage|
 |--|--------|---------|
-|1.|  Display       |         |
-|2.| User-friendly |         |
-|3.|  Use of standard parts      |         |
-|4.|    Energy source     |         |
-|5.|    Cost      |         | 
+|1.|  Display       |   09     |
+|2.| User-friendly |   07      |
+|3.|  Use of standard parts      |      06   |
+|4.|    Energy source     |    04     |
+|5.|    Cost      |    02     | 
 
 ## Pugh chart
 |Objectives|Design 1|Design 2|Design 3|Design 4|
 |----------|--------|--------|---------|-------|
-|   Display       |        |        |         |       |
-|   User friendly    |        |        |         |       |
-|  Use of standard parts       |        |        |         |       |
-|  Energy source        |        |        |         |       |
-| Cost         |        |        |         |       | 
-| Score +  |        |        |         |       |
-| Score -  |        |        |         |       | 
-|  Total   |        |        |         |       | 
+|   Display       |        |  DATUM      |         |       |
+|   User friendly    |        |  DATUM       |         |       |
+|  Use of standard parts       |        |   DATUM      |         |       |
+|  Energy source        |        |  DATUM       |         |       |
+| Cost         |        |   DATUM      |         |       | 
+| Score +  |        |  00      |         |       |
+| Score -  |        |  00      |         |       | 
+|  Total   |        |  00      |         |       | 
 
 ## ***Therefore the best concept is-***
 
