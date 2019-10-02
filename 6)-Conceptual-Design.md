@@ -3,7 +3,7 @@
  ## Objectives
 |||
 |--|--|
-|1|Eneargy Source|
+|1|Energy Source|
 |2|Cost|
 |3| User-Friendly |
 |4|Display|
@@ -13,7 +13,7 @@
 |NO|Objectives|weightage|
 |--|--------|---------|
 |1.|  Display       |         |
-|2.|   User friendly      |         |
+|2.| User-friendly |         |
 |3.|  Use of standard parts      |         |
 |4.|    Energy source     |         |
 |5.|    Cost      |         | 
@@ -37,25 +37,29 @@
 |Design NO.|Objective|Scores given|Justification|
 |----------|---------|------------|-------------|
 |Design 1 | | | |
-|||||
-|||||
-|||||
-|||||
+||Display |||
+||User friendly |||
+|| Use of standard parts|||
+||Energy source|||
+|| Cost  |||
 |Design 2 | | | |
-|||||
-|||||
-|||||
-|||||
+||Display|||
+||User friendly |||
+|| Use of standard parts|||
+||Energy source|||
+|| Cost  |||
 |Design 3 | | | |
-|||||
-|||||
-|||||
-|||||
+||Display |||
+||User friendly |||
+|| Use of standard parts|||
+||Energy source|||
+|| Cost  |||
 |Design 4 | | | |
-|||||
-|||||
-|||||
-|||||
+||Display |||
+||User friendly |||
+|| Use of standard parts|||
+||Energy source|||
+|| Cost  |||
 
 ## ***The best design is***
 
