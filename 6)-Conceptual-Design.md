@@ -5,41 +5,57 @@
 |--|--|
 |1|Eneargy Source|
 |2|Cost|
-|3|User Friendly|
+|3| User-Friendly |
 |4|Display|
-|5||
+|5|Use of standard parts|
 
 ## Assign weightage for the above objectives
 |NO|Objectives|weightage|
 |--|--------|---------|
-|1.| Eneargy Source         |         |
-|2.|  Cost        |         |
-|3.|  User Friendly        |         |
-|4.| Display         |         |
-|5.|          |         | 
+|1.|  Display       |         |
+|2.|   User friendly      |         |
+|3.|  Use of standard parts      |         |
+|4.|    Energy source     |         |
+|5.|    Cost      |         | 
 
 ## Pugh chart
 |Objectives|Design 1|Design 2|Design 3|Design 4|
 |----------|--------|--------|---------|-------|
-| Eneargy Source         |        |        |         |       |
-| Cost         |        |        |         |       |
-| User Friendly         |        |        |         |       |
-| Display         |        |        |         |       |
-|          |        |        |         |       | 
+|   Display       |        |        |         |       |
+|   User friendly    |        |        |         |       |
+|  Use of standard parts       |        |        |         |       |
+|  Energy source        |        |        |         |       |
+| Cost         |        |        |         |       | 
 | Score +  |        |        |         |       |
 | Score -  |        |        |         |       | 
 |  Total   |        |        |         |       | 
 
-## ***There fore the best concept is-***
+## ***Therefore the best concept is-***
 
 ## JUSTIFICATION :
 
 |Design NO.|Objective|Scores given|Justification|
 |----------|---------|------------|-------------|
 |Design 1 | | | |
+|||||
+|||||
+|||||
+|||||
 |Design 2 | | | |
+|||||
+|||||
+|||||
+|||||
 |Design 3 | | | |
+|||||
+|||||
+|||||
+|||||
 |Design 4 | | | |
+|||||
+|||||
+|||||
+|||||
 
 ## ***The best design is***
 
