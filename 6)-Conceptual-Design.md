@@ -43,11 +43,11 @@
 ||Energy source|||
 || Cost  |||
 |Design 2 | | | |
-||Display|||
-||User friendly |||
-|| Use of standard parts|||
-||Energy source|||
-|| Cost  |||
+||Display|0| DATUM |
+||User friendly |0| DATUM |
+|| Use of standard parts|0| DATUM |
+||Energy source|0| DATUM |
+|| Cost  |0| DATUM |
 |Design 3 | | | |
 ||Display |||
 ||User friendly |||
