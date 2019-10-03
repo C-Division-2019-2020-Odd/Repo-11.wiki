@@ -1,5 +1,5 @@
 # CONCEPTUAL DESIGN
-![n](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/IMG-20191003-WA0022.jpg)
+
  
  ## Objectives
 |||
