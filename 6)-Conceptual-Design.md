@@ -39,27 +39,27 @@
 |----------|---------|------------|-------------|
 |Design 1 | | | |
 ||Display |18|displays all the numbers and is easy to understand|
-||User friendly |14|the time can be adjusted by controling one gear|
+|| User-friendly |14|the time can be adjusted by controlling one gear|
 || Use of standard parts|6|the parts used ar very simple and easily available|
-||Energy source|4|it requires eneargy as it is having one DC motor and is in compound gear chain|
+||Energy source|4|it requires energy as it is having one DC motor and is in compound gear chain|
 || Cost  |-2|it's costs can be less as possible|
 |Design 2 | | | |
 ||Display|0| DATUM |
-||User friendly |0| DATUM |
+|| User-friendly |0| DATUM |
 || Use of standard parts|0| DATUM |
 ||Energy source|0| DATUM |
 || Cost  |0| DATUM |
 |Design 3 | | | |
-||Display |18||
-||User friendly |7||
-|| Use of standard parts|-6||
-||Energy source|4||
-|| Cost  |-2||
+||Display |18|displays all the numbers and is easy to understand|
+|| User-friendly |7|there are two pins to set time so it is quite tricky|
+|| Use of standard parts|-6|here there are many different types of gears used|
+||Energy source|4|it requires energy as it is supported by motor|
+|| Cost  |-2|it costs more as it consists of different gear system |
 |Design 4 | | | |
-||Display |18||
-||User friendly |7||
-|| Use of standard parts|6||
-||Energy source|4||
+||Display |18|displays all the numbers and is easy to understand|
+|| User-friendly |7|it is easy to set the time |
+|| Use of standard parts|6|it is made up of compound gear chain and consists of simple gears|
+||Energy source|4|it consists of compound gear chain so it consumes eneargy|
 || Cost  |-2||
 
 ## ***The best design is design 1***
