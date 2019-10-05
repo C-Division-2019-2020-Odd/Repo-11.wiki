@@ -1,9 +1,9 @@
 # LIST OF INPUTS AND OUTPUTS
 |INPUTS|OUTPUTS|
 |--------|--------|
-| Electricity  | Sound eneargy   |
-|              | light eneargy |
-|User Interface settings  |   Dispaly the time      |
+| Electricity  | Sound energy   |
+|              | light energy |
+|User Interface settings  |   Display the time      |
 |      | Swing pendulum  |
 
 
@@ -28,7 +28,7 @@
 |---------------|
 | 1)Hanging the clock           | 
 | 2)Display time  |
-| 3)Hour,Minute and Second's Representation|
+| 3)Hour, Minute and Second's Representation|
 | 4)Indicate at every hour|
 |5)visible at dark|
 |6)Pendulum|
@@ -46,7 +46,7 @@
 # USER SYSTEM INTERFACE
 |SI NO|USER| SI NO|SYSTEM|
 |-----|-----|-----|------|
-|1| SWITCH ON AND OFF|1| RECIEVES ELECTRIC ENERGY/ REMOVE ELECTRICITY|
+|1| SWITCH ON AND OFF|1| RECEIVES ELECTRIC ENERGY/ REMOVE ELECTRICITY|
 |2| SET TIME|2| DISPLAY HOUR|
 ||          |3|DISPLAY MINUTE|
 ||       | 4|   DISPLAY SECOND'S|
@@ -82,7 +82,14 @@
 
 
 # ALTERNATIVE CONCEPTUAL DESIGNS 
-![h](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/IMG-20191003-WA0022.jpg)
+**Design Idea 1**
 ![j](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/IMG-20191003-WA0023.jpg)
+**Design Idea 2**
+
+
+
+**Design Idea 3**
+![h](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/IMG-20191003-WA0022.jpg)
+**Design Idea 4**
 ![h](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/IMG-20191003-WA0024.jpg)
 
