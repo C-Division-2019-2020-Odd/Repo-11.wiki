@@ -82,14 +82,14 @@
 
 
 # ALTERNATIVE CONCEPTUAL DESIGNS 
-**Design Idea 1**
+## ***Design Idea 1***
 ![j](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/IMG-20191003-WA0023.jpg)
-**Design Idea 2**
+## ***Design Idea 2***
 
 
 
-**Design Idea 3**
+## ***Design Idea 3***
 ![h](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/IMG-20191003-WA0022.jpg)
-**Design Idea 4**
+## ***Design Idea 4***
 ![h](https://github.com/C-Division-2019-2020-Odd/Repo-11/blob/master/IMG-20191003-WA0024.jpg)
 
