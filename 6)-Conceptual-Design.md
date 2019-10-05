@@ -24,12 +24,12 @@
 |----------|--------|--------|---------|-------|
 |   Display       |    ++    |  DATUM      |     ++    |   +    |
 |   User friendly    |    ++    |  DATUM       |    +     |   +    |
-|  Use of standard parts       |  +      |   DATUM      |    +     |   +    |
+|  Use of standard parts       |  +      |   DATUM      |    ++    |   +    |
 |  Energy source        |    +    |  DATUM       |     +    |    +   |
 | Cost         |    -    |   DATUM      |    -     |    -   | 
-| Score +  |   42    |  00      |   35      |  28    |
+| Score +  |   42    |  00      |   41      |  28    |
 | Score -  |   02     |  00      |     02    |   02    | 
-|  Total   |    40   |  00      |    33     |  26     | 
+|  Total   |    40   |  00      |    39     |  26     | 
 
 ## ***Therefore the best concept is-DESIGN 1***
 
@@ -41,7 +41,7 @@
 ||Display |++|displays all the numbers and is easy to understand|
 || User-friendly |++|the time can be adjusted by controlling one gear|
 || Use of standard parts|+|the parts used ar very simple and easily available|
-||Energy source|+|it requires energy as it is having one DC motor and is in compound gear chain|
+||Energy source|+|it requires energy as it is having one DC motor|
 || Cost  |-|it's costs can be less as possible|
 |Design 2 | | | |
 ||Display|0| DATUM |
@@ -51,16 +51,16 @@
 || Cost  |0| DATUM |
 |Design 3 | | | |
 ||Display |++|displays all the numbers and is easy to understand|
-|| User-friendly |+|there are two pins to set time so it is quite tricky|
-|| Use of standard parts|+|here there are many different types of gears used|
+|| User-friendly |+|the time is set by directly rotating the minute hand|
+|| Use of standard parts|++|it requires simple gears and easily available|
 ||Energy source|+|it requires energy as it is supported by motor|
-|| Cost  |-|it costs more as it consists of different gear system |
+|| Cost  |-|it's cost can be less as possible|
 |Design 4 | | | |
-||Display |+|displays all the numbers and is easy to understand|
-|| User-friendly |+|it is easy to set the time |
+||Display |+|displays numbers by following different mechanism so it is difficult to read comfortably|
+|| User-friendly |+|it is difficult to set time as all hour, minute and second's have different mechanism|
 || Use of standard parts|+|it is made up of compound gear chain and consists of simple gears|
 ||Energy source|+|it consists of compound gear chain so it consumes eneargy|
-|| Cost  |-||
+|| Cost  |-|the cost can be as less as possible|
 
 ## ***The best design is design 1***
 
