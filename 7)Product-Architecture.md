@@ -11,8 +11,8 @@
 ||Display System|Notification |
 |--|--|--|
 |Energy|1|1|
-|Data|||
-|Material|||
+|Data|1|1|
+|Material|1|0|
 |Spatial||0|
 
 **2)Display System**
