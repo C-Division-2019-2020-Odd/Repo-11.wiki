@@ -21,7 +21,7 @@
 |--|--|--|
 |Energy|0|1|
 |Data|1|1|
-|Material|||
+|Material||0|
 |Spatial||0|
 
 **3)Notification**
