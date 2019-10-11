@@ -10,7 +10,7 @@
 
 ||Display System|Notification |
 |--|--|--|
-|Energy|||
+|Energy|1|1|
 |Data|||
 |Material|||
 |Spatial|||
