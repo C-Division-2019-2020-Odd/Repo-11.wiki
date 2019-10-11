@@ -19,10 +19,10 @@
 
 ||User Interface|Notification |
 |--|--|--|
-|Energy|||
-|Data|||
+|Energy|0|1|
+|Data|1|1|
 |Material|||
-|Spatial|||
+|Spatial||0|
 
 **3)Notification**
 
