@@ -13,7 +13,7 @@
 |Energy|1|1|
 |Data|1|1|
 |Material|1|0|
-|Spatial||0|
+|Spatial|1|0|
 
 **2)Display System**
 
@@ -22,7 +22,7 @@
 |Energy|0|1|
 |Data|1|1|
 |Material|0|0|
-|Spatial||0|
+|Spatial|1|0|
 
 **3)Notification**
 
@@ -31,6 +31,6 @@
 |Energy|0|1|
 |Data|0|1|
 |Material|0|0|
-|Spatial|||
+|Spatial|0|0|
 
 
