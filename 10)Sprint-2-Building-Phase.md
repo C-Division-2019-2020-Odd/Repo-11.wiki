@@ -63,7 +63,7 @@ pinMode(13,OUTPUT);
 
 pinMode(34,INPUT);
 
-
+pinMode(35,INPUT);
 
 Serial.begin(9600);
 
