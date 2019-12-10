@@ -7,13 +7,11 @@
 
 2.acrylic sheet
 
-3.nylon rod
+3.nylon rod (25mm)
 
 4.nuts
 
 5.bolts
-
-6.15 teathed gear of dia=3cm
 
 7.glue
 
