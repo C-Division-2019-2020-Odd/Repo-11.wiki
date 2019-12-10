@@ -37,8 +37,8 @@ The number of motors used in our mechanical clock are as follows:
 
 Motors selected with there RPM, Voltage and the current requirement is as follows:
 
-|SI.NO|motor type|RPM|voltage|current|
-|----|------------------------|-----------------|-------------|------|
-|1|stepper motor||||
-|2|stepper motor||||
-|3|stepper motor||||
+|SI.NO|motor type|voltage|
+|----|------------------------|-------------|
+|1|stepper motor|5v|
+|2|stepper motor|5v|
+|3|stepper motor|5v|
