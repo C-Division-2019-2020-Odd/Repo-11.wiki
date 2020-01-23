@@ -13,6 +13,32 @@
 |9|On what type of substrate it should draw?|Any substrate|Objective|
 |10|What is source of power for it?|Dc source|Objective|
 # 1.2 Identifing Clients Objectives
-|SL.NO|Objectives|
+ |SL.NO|Objectives|
 |-----|----------|
-|
+|1| Machine must be semi automatic |
+|2|Portable machine  |
+|3|It should draw one diagram per 20 minutes|
+|4|Which can draw on different substrates |
+|5| Which can draw different shapes |
+|6|Which should not produce more noise |
+|7|With battery backup|
+#1.3 Identify Constraits
+ |SL.NO|Constraits|
+ |-----|----------|
+ |1|Machine should be less than 3 kg|
+ |2|Machine can draw only 2D diagrams|
+ |3|Machine can draw image with only one colour|
+ |4|Machine can draw one image at a time|
+ |5|Machine cost should be within 3000|
+ |6|It should draw three image per hour|
+ |7|Machine dimension should be|
+ |8|Machine scontinuouslyhould work for 3 hours|
+# 1.4Establish Functions
+|SL.NO|Functions|
+|-----|---------|
+|1|User friendly|
+|2|Witch can draw different shapes neatly|
+|3|Which can draw on different substrates |
+|4|After finishing the diagram it should indicate|
+|5|It should not produce more noise|
+
